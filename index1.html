@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eslatmakar | KITCHINLAB</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">KITCHIN<span>LAB</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Asosiy</a></li>
+            <li><a href="index1.html">Eslatmalar</a></li>
+            <li><a href="index2.html">Retseptlar</a></li>
+            <li><a href="index3.html">Maslahatlar</a></li>
+            <li><a href="index4.html" class="active">MiniBozor</a></li>
+        </ul>
+    </nav>
+
+    <header class="page-header">
+        <h1><i class="fas fa-bell"></i> Eslatmakar</h1>
+        <p>Hech narsa isrof bo'lmasin, hamma narsa vaqtida tayyor bo'lsin.</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <!-- 1. Mahsulot muddati -->
+            <div class="card">
+                <div class="card-body">
+                    <span class="status-tag status-urgent">Diqqat!</span>
+                    <h3>Muzlatkich nazorati</h3>
+                    <p>Quyidagi mahsulotlar muddati tugashiga oz qoldi:</p>
+                    <ul class="reminder-list">
+                        <li class="reminder-item">
+                            <span><i class="fas fa-cheese"></i> Sut mahsulotlari</span>
+                            <strong>2 kun</strong>
+                        </li>
+                        <li class="reminder-item">
+                            <span><i class="fas fa-drumstick-bite"></i> Go'sht (mol)</span>
+                            <strong>Bugun</strong>
+                        </li>
+                    </ul>
+                    <a href="#" class="btn" style="width:100%; text-align:center;">Yangilash</a>
+                </div>
+            </div>
+
+            <!-- 2. Pishirish taymeri -->
+            <div class="card">
+                <div class="card-body">
+                    <span class="status-tag status-warning">Jarayonda</span>
+                    <h3>Pishirish taymeri</h3>
+                    <p>Hozir gaz ustida:</p>
+                    <div style="font-size: 32px; font-weight: bold; color: var(--main-green); margin: 15px 0;">
+                        12:45 <span style="font-size: 14px;">qoldi</span>
+                    </div>
+                    <p><i class="fas fa-utensils"></i> Dimlama (past olovda)</p>
+                    <button class="btn" style="background: #ff7675; border:none; cursor:pointer;">To'xtatish</button>
+                </div>
+            </div>
+
+            <!-- 3. Bozorlik ro'yxati -->
+            <div class="card">
+                <div class="card-body">
+                    <span class="status-tag status-ok">Reja</span>
+                    <h3>Bozorlik ro'yxati</h3>
+                    <ul class="reminder-list">
+                        <li class="reminder-item">
+                            <label><input type="checkbox"> 2 kg Sabzi (qizil)</label>
+                        </li>
+                        <li class="reminder-item">
+                            <label><input type="checkbox"> 1 qop Un (1-nav)</label>
+                        </li>
+                        <li class="reminder-item">
+                            <label><input type="checkbox"> Zira va kashnich</label>
+                        </li>
+                    </ul>
+                    <div style="margin-top: 20px;">
+                        <input type="text" placeholder="Yangi narsa qo'shish..." style="padding: 8px; border: 1px solid #ddd; border-radius: 4px; width: 70%;">
+                        <button class="btn" style="padding: 8px 15px; margin-top: 0;">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 KITCHINLAB | Aqlli Oshxona Tizimi</p>
+    </footer>
+</body>
+</html>

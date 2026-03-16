@@ -1,0 +1,132 @@
+:root {
+    --main-green: #8d0f0f; /* To'q yashil */
+    --accent-yellow: #2c3d12; /* Xanff0tal/Oltin rang */
+    --light-bg: #f8f9fa;
+    --text-dark: #445a14;
+    --white: #ffffff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background: var(--light-bg); color: var(--text-dark); line-height: 1.6; }
+
+/* Navigatsiya */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 8%; background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000;
+}
+.logo { font-size: 24px; font-weight: bold; color: var(--main-green); text-decoration: none; }
+.logo span { color: var(--accent-yellow); }
+.nav-links { list-style: none; display: flex; gap: 25px; }
+.nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 600; font-size: 15px; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--main-green); border-bottom: 2px solid var(--accent-yellow); }
+
+/* Sahifa sarlavhasi */
+.page-header { padding: 40px 10%; background: var(--main-green); color: var(--white); text-align: center; }
+
+/* Gridlar */
+.container { padding: 50px 8%; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+
+/* Kartochkalar */
+.card { background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+.card-img { height: 200px; background-size: cover; background-position: center; }
+.card-body { padding: 20px; }
+.card-category { color: var(--accent-yellow); font-size: 12px; font-weight: bold; text-transform: uppercase; }
+.card-title { margin: 10px 0; font-size: 20px; color: var(--main-green); }
+
+/* Tugmalar */
+.btn { display: inline-block; padding: 10px 25px; background: var(--main-green); color: white; text-decoration: none; border-radius: 5px; font-weight: 600; margin-top: 10px; transition: 0.3s; }
+.btn:hover { background: var(--accent-yellow); }
+
+footer { background: var(--main-green); color: white; text-align: center; padding: 30px; margin-top: 50px; }
+.button{
+    color:red;
+}
+/* 1. Brauzerning standart bo'shliqlarini o'chiramiz */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* 2. Header qismi */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: white;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: #800000; /* To'q qizil */
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.navbar a.active {
+    border-bottom: 2px solid #800000;
+}
+
+/* 3. Qizil sarlavha qismi */
+.title-section {
+    background-color: #800000;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* 4. Rasmni bo'shliqsiz joylashtirish */
+.image-container {
+    width: 100%;
+    line-height: 0; /* Rasm tagidagi mayda bo'shliqni yo'qotadi */
+}
+
+.image-container img {
+    width: 100%;    /* Rasm ekranni to'liq egallaydi */
+    height: auto;
+    display: block; /* Inline elementlardagi bo'shliqni yo'qotish uchun */
+}
+/* Eslatmalar uchun qo'shimcha uslublar */
+.status-tag {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.status-urgent { background: #ff7675; color: white; } /* Muddati o'tgan */
+.status-warning { background: #ffe66d; color: #2d3436; } /* Tugash arafasida */
+.status-ok { background: #55efc4; color: #1b4332; } /* Yaxshi */
+
+.reminder-list {
+    list-style: none;
+    text-align: left;
+}
+.reminder-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+.reminder-item input[type="checkbox"] {
+    margin-right: 10px;
+    accent-color: var(--main-green);
+}
